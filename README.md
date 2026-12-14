@@ -1,5 +1,7 @@
 # RailChai
 
+**Live:** [railchai.vercel.app](https://railchai.vercel.app) · **Source:** [github.com/AlokGond/railchai](https://github.com/AlokGond/railchai)
+
 A fictional vintage railway pantry service, established 1952, built as a fully responsive React storefront. Passengers can browse the menu, build a chai tray, order against a PNR, and follow the cup from pantry car or platform stall to the berth. A three-role crew console handles the operations side.
 
 The PNR desk uses **live Indian Railways PNR and train-schedule data** through ConfirmTkt's public web endpoints. Current tickets resolve to their real train, boarding/destination stations, seat (or waitlist status) and the major stops in between. Invalid, flushed or unavailable PNRs fall back to a fictional demo manifest so the flow never dead-ends.
@@ -87,7 +89,7 @@ Open **Crew console** from the PNR desk, footer, or mobile menu to switch betwee
 
 ## Deploy
 
-The app is a static Vite build. On Vercel, import the GitHub repo, keep the Vite preset, and add the two `VITE_SUPABASE_*` variables to Production, Preview and Development. Build command: `pnpm build`; output directory: `dist`.
+The app is a static Vite build deployed at [railchai.vercel.app](https://railchai.vercel.app). The Vercel project is connected to the GitHub repo, so pushes to `main` auto-deploy. The two `VITE_SUPABASE_*` variables are set for Production, Preview and Development. Build command: `pnpm build`; output directory: `dist`.
 
 ## Notes
 
